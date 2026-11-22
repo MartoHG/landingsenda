@@ -624,6 +624,23 @@ a {
   margin-top: var(--esp-3);
 }
 
+/* La dirección visible, para quien prefiera copiarla */
+.contacto__correo {
+  order: 1;
+  flex-basis: 100%;
+  color: var(--color-texto-sobre-oscuro-suave);
+  font-size: var(--texto-s);
+}
+
+.contacto__correo a {
+  /* Área de toque de 44 px sin mover el texto: el relleno se compensa con margen */
+  display: inline-block;
+  padding-block: 12px;
+  margin-block: -12px;
+  color: var(--color-verde-claro);
+  font-weight: var(--peso-destacado);
+}
+
 .cierre__acciones .falta {
   font-size: var(--texto-xs);
 }

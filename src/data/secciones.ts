@@ -62,11 +62,14 @@ export const ingreso = {
   falta: 'URL de ingreso a SENDA en producción',
 };
 
-/** Canal de contacto: pendiente del equipo (.ai/pendientes-cliente.md). */
+const correoContacto = 'senda@pp32026.com.ar';
+
+/** Canal de contacto: el mail abre el correo con el asunto ya escrito. */
 export const contacto = {
-  disponible: false,
-  rotulo: 'Ver SENDA en mi escuela',
-  href: '#contacto',
+  disponible: true,
+  rotulo: 'Escribinos por mail',
+  correo: correoContacto,
+  href: `mailto:${correoContacto}?subject=${encodeURIComponent('Quiero ver SENDA en mi escuela')}`,
   falta: 'canal de contacto: WhatsApp o mail, número o casilla',
 };
 

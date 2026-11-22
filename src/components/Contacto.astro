@@ -11,6 +11,9 @@ import { contacto } from '../data/secciones';
     <a class="boton boton--sobre-oscuro" href={contacto.href}>
       {contacto.rotulo}
     </a>
+    <p class="contacto__correo">
+      O escribinos a <a href={`mailto:${contacto.correo}`}>{contacto.correo}</a>
+    </p>
   ) : (
     <p class="falta">[FALTA: {contacto.falta}]</p>
   )

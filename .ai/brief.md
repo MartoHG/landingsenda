@@ -61,8 +61,8 @@ Relevado con el usuario el 2026-11-15. Lo que no se dijo queda como
   (`https://senda.pp32026.com.ar/login`). La landing no lleva la fecha de la
   presentación porque queda publicada después; los datos de la presentación
   van en el mail.
-- **Canal:** [FALTA: canal de contacto: WhatsApp o mail, número o casilla y
-  quién responde. Lo define el equipo.]
+- **Canal:** mail a `senda@pp32026.com.ar`, definido por el equipo. El botón
+  abre el correo con el asunto «Quiero ver SENDA en mi escuela».
 
 ## Material real
 
@@ -109,7 +109,7 @@ El equipo de SENDA, desde el repositorio. Sin panel: es un sitio estático.
 - **Entrega acordada:** en línea el lunes 2026-11-16, a más tardar el martes
   2026-11-17, que es cuando salen los mails. Presentación pública: jueves
   2026-11-26.
-- **Depende de:** el canal de contacto (equipo) y la revisión de los textos
+- **Depende de:** la revisión de los textos
   (equipo).
 
 ## Estimación
