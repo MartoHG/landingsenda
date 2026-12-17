@@ -1,5 +1,6 @@
-// @ts-check
 import { defineConfig } from 'astro/config';
 
-// https://astro.build/config
-export default defineConfig({});
+export default defineConfig({
+  // Dominio público: sitemap y URLs absolutas salen de acá
+  site: 'https://sendaedu.com.ar',
+});

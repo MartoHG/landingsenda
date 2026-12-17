@@ -1,10 +1,12 @@
 # Estado · landingsenda
 
-- **Etapa:** Diseño de escritorio y celular, en la rama `rediseno-senda-s` (2026-11-17).
+- **Etapa:** Publicada desde `main` en Cloudflare Pages (https://landingsenda.pages.dev/ y sendaedu.com.ar). Ajustes chicos de contenido y SEO.
 - **Concepto:** La senda del isotipo. Fondo blanco, senda en S que nace fina y se ensancha con el scroll, y secciones con capturas reales de SENDA.
-- **Hecho:** barra fija, portada con la pantalla de ingreso, secciones qué hace, EDTE, por qué SENDA, módulos y para quién, cierre de contacto y pie. Capturas reales a 2x y PDF del calificador y el RITE. Tarjetas de vidrio, animaciones suaves atadas al scroll e imagen para compartir.
-- **Próximo paso:** publicada en https://landingsenda.pages.dev/ con el contacto por mail; los mails a las escuelas ya salieron. Falta conectar el dominio propio.
+- **Hecho:** barra fija, portada, qué hace, EDTE, por qué SENDA, módulos y para quién, cierre de contacto y pie. Pie con "Desarrollado por Boolex". Cierre con mail y WhatsApp (número personal provisorio, constante `whatsapp` en `src/data/secciones.ts`). `site`, `robots.txt` y `sitemap.xml`.
+- **Próximo paso:** cambiar el mail de contacto a `senda@boolex.com.ar` cuando exista la casilla (Zoho Mail; requiere que boolex.com.ar resuelva). Después, guías para escuelas bonaerenses (SEO).
 
 ## Bloqueos
 
-- Conectar `sendaedu.com.ar` a Cloudflare Pages; mientras tanto, la vista previa del link en WhatsApp no muestra la imagen para compartir.
+- La casilla `senda@boolex.com.ar` no existe todavía: hasta entonces el contacto sigue en `senda@pp32026.com.ar` para no perder mails.
+- El ingreso al sistema sigue en `senda.pp32026.com.ar` (decisión del equipo: se cambia cuando muden el sistema).
+- WhatsApp usa un número personal hasta que haya línea de empresa.

@@ -73,6 +73,17 @@ export const contacto = {
   falta: 'canal de contacto: WhatsApp o mail, número o casilla',
 };
 
+/**
+ * WhatsApp del equipo. Número personal provisorio: cuando haya línea de la
+ * empresa se cambia solo acá.
+ */
+const whatsappNumero = '5492284667752';
+export const whatsapp = {
+  rotulo: 'Escribinos por WhatsApp',
+  visible: '+54 9 2284 66-7752',
+  href: `https://wa.me/${whatsappNumero}?text=${encodeURIComponent('Hola, quiero ver SENDA en mi escuela.')}`,
+};
+
 export const queHace = {
   seccion: {
     id: 'que-hace',

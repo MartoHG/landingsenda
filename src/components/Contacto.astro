@@ -3,7 +3,7 @@
  * Acción principal del cierre: escribirle al equipo para ver SENDA en la
  * escuela. Mientras el canal no esté definido, muestra el pendiente visible.
  */
-import { contacto } from '../data/secciones';
+import { contacto, whatsapp } from '../data/secciones';
 ---
 
 {
@@ -11,8 +11,12 @@ import { contacto } from '../data/secciones';
     <a class="boton boton--sobre-oscuro" href={contacto.href}>
       {contacto.rotulo}
     </a>
+    <a class="boton boton--sobre-oscuro" href={whatsapp.href} target="_blank" rel="noopener">
+      {whatsapp.rotulo}
+    </a>
     <p class="contacto__correo">
-      O escribinos a <a href={`mailto:${contacto.correo}`}>{contacto.correo}</a>
+      O escribinos a <a href={`mailto:${contacto.correo}`}>{contacto.correo}</a> o al WhatsApp{' '}
+      <a href={whatsapp.href} target="_blank" rel="noopener">{whatsapp.visible}</a>
     </p>
   ) : (
     <p class="falta">[FALTA: {contacto.falta}]</p>
