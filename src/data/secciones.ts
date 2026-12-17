@@ -62,7 +62,7 @@ export const ingreso = {
   falta: 'URL de ingreso a SENDA en producción',
 };
 
-const correoContacto = 'senda@pp32026.com.ar';
+const correoContacto = 'senda@boolex.com.ar';
 
 /** Canal de contacto: el mail abre el correo con el asunto ya escrito. */
 export const contacto = {
